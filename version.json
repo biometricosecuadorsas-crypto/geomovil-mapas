@@ -1,9 +1,9 @@
 {
-  "versionCode": 5,
-  "versionName": "1.2026.12",
-  "url": "https://github.com/biometricosecuadorsas-crypto/geomovil-mapas/releases/download/apk-1.2026.12/GeoMovil_Offline.apk",
-  "bytes": 4917481,
-  "sha256": "138ced7d9d80af8fb5cfb465c6d1925811690e62063065bab03cc8a7f0e46d71",
+  "versionCode": 6,
+  "versionName": "1.2026.13",
+  "url": "https://github.com/biometricosecuadorsas-crypto/geomovil-mapas/releases/download/apk-1.2026.13/GeoMovil_Offline.apk",
+  "bytes": 4917973,
+  "sha256": "89d0686893d37a3c49c5b0efe34e446ea1a47335cbfa20753f85ce4e496c76cc",
   "minimo": 0,
-  "notas": "Corrige el mapa (se ven calles y lugares con o sin internet) y el encabezado debajo de la barra del teléfono."
+  "notas": "Corrige el botón Actualizar (ya no reinstala una versión vieja), el mapa sin internet y el encabezado."
 }
